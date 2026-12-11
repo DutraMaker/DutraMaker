@@ -1,16 +1,28 @@
-## Hi there 👋
 
-<!--
-**DutraMaker/DutraMaker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<table>
+<tr>
+<td>
 
-Here are some ideas to get you started:
+<div align="center">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <br/>
+
+  <h2>◦ DUTRAMAKER</h2>
+
+  <h1>Designed to be simple.</h1>
+
+  <p>Technology · Design · Innovation</p>
+
+  <br/>
+
+  <img src="https://img.shields.io/badge/DEVELOPMENT-14243A?style=for-the-badge&labelColor=101D30&color=263F5C" />
+
+  <img src="https://img.shields.io/badge/CREATIVITY-14243A?style=for-the-badge&labelColor=101D30&color=263F5C" />
+
+  <br/><br/>
+
+</div>
+
+</td>
+</tr>
+</table>
