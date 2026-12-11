@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="DutraMaker - Midnight Navy Glass" />
+  <img src="./assets/hero.svg" width="85%" alt="DutraMaker - Midnight Navy Glass" />
 </p>
 
 <h2 align="center">The person behind the code.</h2>
