@@ -31,8 +31,6 @@ I'm interested in exploring new technologies, developing creative solutions and 
 
 ## Selected Projects
 
-<!-- Add your project links here -->
-
 <p align="center">
   <i>Ideas become reality through execution.</i>
 </p>
@@ -54,9 +52,15 @@ I'm interested in exploring new technologies, developing creative solutions and 
 ## Connect
 
 <p align="center">
+
   <a href="https://github.com/DutraMaker">
     <img src="https://img.shields.io/badge/GitHub-View%20Profile-14243A?style=for-the-badge&logo=github&logoColor=FFFFFF" />
   </a>
+
+  <a href="https://discord.com/users/ecoamos">
+    <img src="https://img.shields.io/badge/Discord-ecoamos-14243A?style=for-the-badge&logo=discord&logoColor=FFFFFF" />
+  </a>
+
 </p>
 
 <br/>
