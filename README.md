@@ -1,12 +1,11 @@
-
-<p align="center">
+ <p align="center">
   <img src="./assets/hero.svg" width="85%" alt="DutraMaker - Midnight Navy Glass" />
 </p>
 
 <h2 align="center">The person behind the code.</h2>
 
 <p align="center">
-  Developer · Technology Enthusiast · Creator
+  Developer · Designer · Technology Enthusiast · Creator
 </p>
 
 <br/>
@@ -15,7 +14,33 @@
 
 I believe technology should be intuitive, purposeful and beautifully simple.
 
-I'm interested in exploring new technologies, developing creative solutions and continuously improving my skills.
+I'm interested in exploring new technologies, developing creative solutions, building digital experiences and continuously improving my skills across design and development.
+
+<br/>
+
+## Tools & Technologies
+
+**Development**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/HTML5-14243A?style=for-the-badge&logo=html5&logoColor=E8F1FA" />
+  <img src="https://img.shields.io/badge/CSS3-14243A?style=for-the-badge&logo=css3&logoColor=E8F1FA" />
+  <img src="https://img.shields.io/badge/Lua-14243A?style=for-the-badge&logo=lua&logoColor=E8F1FA" />
+</p>
+
+**Design**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Figma-14243A?style=for-the-badge&logo=figma&logoColor=E8F1FA" />
+  <img src="https://img.shields.io/badge/Photoshop-14243A?style=for-the-badge&logo=adobephotoshop&logoColor=E8F1FA" />
+</p>
+
+**FiveM & Modding**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/FiveM-14243A?style=for-the-badge&logo=fivem&logoColor=E8F1FA" />
+  <img src="https://img.shields.io/badge/OpenIV-14243A?style=for-the-badge&logoColor=E8F1FA" />
+</p>
 
 <br/>
 
