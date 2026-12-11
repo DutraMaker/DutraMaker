@@ -1,28 +1,68 @@
 
-<table>
-<tr>
-<td>
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="DutraMaker - Midnight Navy Glass" />
+</p>
 
-<div align="center">
+<h2 align="center">The person behind the code.</h2>
 
-  <br/>
+<p align="center">
+  Developer · Technology Enthusiast · Creator
+</p>
 
-  <h2>◦ DUTRAMAKER</h2>
+<br/>
 
-  <h1>Designed to be simple.</h1>
+## About
 
-  <p>Technology · Design · Innovation</p>
+I believe technology should be intuitive, purposeful and beautifully simple.
 
-  <br/>
+I'm interested in exploring new technologies, developing creative solutions and continuously improving my skills.
 
-  <img src="https://img.shields.io/badge/DEVELOPMENT-14243A?style=for-the-badge&labelColor=101D30&color=263F5C" />
+<br/>
 
-  <img src="https://img.shields.io/badge/CREATIVITY-14243A?style=for-the-badge&labelColor=101D30&color=263F5C" />
+## Focus
 
+<p align="center">
+  <img src="https://img.shields.io/badge/01-Development-14243A?style=for-the-badge&labelColor=0B1422&color=263F5C" />
+  <img src="https://img.shields.io/badge/02-Innovation-14243A?style=for-the-badge&labelColor=0B1422&color=263F5C" />
+  <img src="https://img.shields.io/badge/03-Design-14243A?style=for-the-badge&labelColor=0B1422&color=263F5C" />
+</p>
+
+<br/>
+
+## Selected Projects
+
+<!-- Add your project links here -->
+
+<p align="center">
+  <i>Ideas become reality through execution.</i>
+</p>
+
+<br/>
+
+## GitHub
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=DutraMaker&show_icons=true&hide_border=true&bg_color=0B1422&title_color=B8D0EA&text_color=DCE6F3&icon_color=8FB5DF&border_radius=24"
+    width="85%"
+    alt="GitHub statistics"
+  />
+</p>
+
+<br/>
+
+## Connect
+
+<p align="center">
+  <a href="https://github.com/DutraMaker">
+    <img src="https://img.shields.io/badge/GitHub-View%20Profile-14243A?style=for-the-badge&logo=github&logoColor=FFFFFF" />
+  </a>
+</p>
+
+<br/>
+
+<p align="center">
+  <sub>DESIGNED WITH PURPOSE. BUILT WITH PRECISION.</sub>
   <br/><br/>
-
-</div>
-
-</td>
-</tr>
-</table>
+  <sub>© DutraMaker</sub>
+</p>
