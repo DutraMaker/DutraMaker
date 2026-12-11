@@ -35,7 +35,7 @@
     <circle cx="80" cy="390" r="230" fill="url(#glow)"/>
 
     <!-- Brand -->
-    <text x="75" y="65"
+    <text x="85" y="65"
           fill="#AFC5DE"
           font-family="Arial, sans-serif"
           font-size="15"
@@ -44,7 +44,7 @@
     </text>
 
     <!-- Main typography -->
-    <text x="75" y="175"
+    <text x="85" y="150"
           fill="#F4F8FD"
           font-family="Arial, sans-serif"
           font-size="76"
@@ -53,7 +53,7 @@
       Less, but
     </text>
 
-    <text x="75" y="250"
+    <text x="85" y="225"
           fill="#F4F8FD"
           font-family="Arial, sans-serif"
           font-size="76"
@@ -62,7 +62,8 @@
       better.
     </text>
 
-    <text x="80" y="300"
+    <!-- Subtitle -->
+    <text x="85" y="275"
           fill="#AFC4DC"
           font-family="Arial, sans-serif"
           font-size="14"
