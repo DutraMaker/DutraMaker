@@ -12,8 +12,8 @@
     </linearGradient>
 
     <linearGradient id="glass" x1="0" y1="0" x2="0.8" y2="1">
-      <stop offset="0%" stop-color="#D9EBFF" stop-opacity=".13"/>
-      <stop offset="100%" stop-color="#D9EBFF" stop-opacity=".025"/>
+      <stop offset="0%" stop-color="#D9EBFF" stop-opacity=".16"/>
+      <stop offset="100%" stop-color="#D9EBFF" stop-opacity=".045"/>
     </linearGradient>
 
     <radialGradient id="glow">
@@ -22,22 +22,17 @@
     </radialGradient>
 
     <clipPath id="round">
-      <rect x="0" y="0" width="1000" height="390"
-            rx="64" ry="64"/>
+      <rect width="1000" height="390" rx="64" ry="64"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#round)">
 
-    <!-- Background -->
-    <rect width="1000" height="390"
-          fill="url(#background)"/>
+    <!-- Main background -->
+    <rect width="1000" height="390" fill="url(#background)"/>
 
-    <circle cx="850" cy="50" r="290"
-            fill="url(#glow)"/>
-
-    <circle cx="80" cy="390" r="230"
-            fill="url(#glow)"/>
+    <circle cx="850" cy="50" r="290" fill="url(#glow)"/>
+    <circle cx="80" cy="390" r="230" fill="url(#glow)"/>
 
     <!-- Brand -->
     <text x="75" y="65"
@@ -49,7 +44,7 @@
     </text>
 
     <!-- Main typography -->
-    <text x="75" y="190"
+    <text x="75" y="185"
           fill="#F4F8FD"
           font-family="Arial, sans-serif"
           font-size="76"
@@ -58,7 +53,7 @@
       Less, but
     </text>
 
-    <text x="75" y="270"
+    <text x="75" y="260"
           fill="#F4F8FD"
           font-family="Arial, sans-serif"
           font-size="76"
@@ -67,25 +62,25 @@
       better.
     </text>
 
-    <text x="80" y="310"
+    <text x="80" y="300"
           fill="#AFC4DC"
           font-family="Arial, sans-serif"
           font-size="14"
           letter-spacing="3">
-      TECHNOLOGY  /  DESIGN  /  DEVELOPMENT
+      TECHNOLOGY / DESIGN / DEVELOPMENT
     </text>
 
-    <!-- Single glass surface -->
-    <rect x="65" y="320"
-          width="870"
-          height="55"
-          rx="27.5"
+    <!-- Floating glass panel -->
+    <rect x="85" y="326"
+          width="830"
+          height="48"
+          rx="24"
           fill="url(#glass)"/>
 
-    <text x="500" y="354"
+    <text x="500" y="356"
           fill="#DCE9F7"
           font-family="Arial, sans-serif"
-          font-size="13"
+          font-size="12"
           letter-spacing="3"
           text-anchor="middle">
       SIMPLICITY. PRECISION. INNOVATION.
