@@ -1,3 +1,4 @@
+
 <p align="center">
   <img src="./assets/hero.svg" width="85%" alt="DutraMaker" />
 </p>
@@ -58,12 +59,12 @@ I'm interested in exploring new technologies, developing creative solutions, bui
 
 ### 01 — dutra | World Designers
 
-Personal portfolio showcasing my creative identity, interactive web experience and the N4TA project.
+Personal portfolio showcasing my creative identity, design work and interactive web experience.
 
 - Personal branding and creative direction
+- Front-end development
 - Interactive website experience
-- Web design and front-end development
-- N4TA project presentation
+- Visual design and digital presentation
 
 <p align="center">
   <a href="https://dutrafpss.vercel.app/">
@@ -73,10 +74,10 @@ Personal portfolio showcasing my creative identity, interactive web experience a
 
 ### 02 — N4TA
 
-A competitive FiveM line built around community, teamwork and continuous improvement.
+A competitive FiveM project focused on community, teamwork and visual identity.
 
 - Competitive gaming community
-- Visual identity and digital presence
+- Visual identity and branding
 - Creative direction
 - FiveM ecosystem
 
@@ -104,11 +105,12 @@ A competitive FiveM line built around community, teamwork and continuous improve
   <a href="https://github.com/DutraMaker">
     <img src="https://img.shields.io/badge/GitHub-View%20Profile-14243A?style=for-the-badge&logo=github&logoColor=FFFFFF" />
   </a>
-
   <a href="https://dutrafpss.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-14243A?style=for-the-badge&logo=vercel&logoColor=FFFFFF" />
+    <img src="https://img.shields.io/badge/Website-Visit%20Portfolio-14243A?style=for-the-badge&logo=vercel&logoColor=FFFFFF" />
   </a>
-
+  <a href="https://www.behance.net/dutrafps">
+    <img src="https://img.shields.io/badge/Behance-View%20Portfolio-14243A?style=for-the-badge&logo=behance&logoColor=FFFFFF" />
+  </a>
   <a href="https://discord.com/users/ecoamos">
     <img src="https://img.shields.io/badge/Discord-ecoamos-14243A?style=for-the-badge&logo=discord&logoColor=FFFFFF" />
   </a>
