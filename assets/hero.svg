@@ -71,13 +71,13 @@
     </text>
 
     <!-- Floating glass panel -->
-    <rect x="85" y="326"
+    <rect x="85" y="310"
           width="830"
           height="48"
           rx="24"
           fill="url(#glass)"/>
 
-    <text x="500" y="356"
+    <text x="500" y="340"
           fill="#DCE9F7"
           font-family="Arial, sans-serif"
           font-size="12"
